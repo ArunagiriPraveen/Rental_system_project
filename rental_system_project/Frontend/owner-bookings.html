@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Owner Bookings - RentalHub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<header class="navbar">
+
+    <div class="logo">
+        RentalHub
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="items.html">
+            Items
+        </a>
+
+        <button
+            id="logoutBtn"
+            class="nav-logout"
+        >
+            Logout
+        </button>
+
+    </nav>
+
+</header>
+
+
+<main class="page-container">
+
+
+    <section class="page-header">
+
+        <h1>Owner Bookings</h1>
+
+        <p>
+            Manage booking requests for your items.
+        </p>
+
+    </section>
+
+
+    <div
+        id="ownerError"
+        class="error-message hidden"
+    ></div>
+
+
+    <div
+        id="ownerSuccess"
+        class="success-message hidden"
+    ></div>
+
+
+    <div
+        id="ownerLoading"
+        class="loading"
+    >
+        Loading bookings...
+    </div>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Item</th>
+
+                    <th>Renter</th>
+
+                    <th>Start Date</th>
+
+                    <th>End Date</th>
+
+                    <th>Total</th>
+
+                    <th>Status</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="bookingsTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <div
+        id="noBookings"
+        class="no-data hidden"
+    >
+        No pending bookings found.
+    </div>
+
+
+</main>
+
+
+<script src="js/api.js"></script>
+<script src="js/owner.js"></script>
+
+</body>
+</html>

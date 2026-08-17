@@ -52,7 +52,7 @@ backend/
 *** items/
 
 frontend/
-*** index.html
+*** index.html  
 *** login.html
 *** register.html
 *** items.html

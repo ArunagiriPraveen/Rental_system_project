@@ -58,8 +58,10 @@ frontend/
 *** items.html
 *** booking.html
 *** owner-bookings.html
+
 *** css/
 * *** style.css
+* 
 *** js/
 * *** api.js
 * *** auth.js
